@@ -1,0 +1,260 @@
+/*.contenedor{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+.caja{
+   width:320px;
+    min-height:110px;
+    background:linear-gradient(135deg, #c8ecff, #d8c1ff);
+    border-radius: 2px;
+    border:2px solid rgba(255,255,255,0.7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    padding:20px;
+    font-size:20px;
+    font-weight:bold;
+    color:#3b245f;
+    text-align:center;
+    box-shadow:0 12px 25px rgba(97, 74, 145, 0.35);
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+    135deg,
+    #dff6ff,
+    #efe1ff,
+    #cfeeff);
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    background-size: 400% 400%;
+
+  animation: rotate-bg-color 10s infinite;
+}
+
+@keyframes rotate-bg-color {
+  0% {
+    background-color: rgb(101, 186, 255);
+  }
+  10% {
+    background-color: rgb(255, 117, 117);
+  }
+  20% {
+    background-color: rgb(255, 227, 176);
+  }
+  30% {
+    background-color: rgb(255, 255, 146);
+  }
+  40% {
+    background-color: rgb(160, 255, 160);
+  }
+  50% {
+    background-color: rgb(120, 120, 255);
+  }
+  60% {
+    background-color: rgb(186, 90, 255);
+  }
+  70% {
+    background-color: violet;
+  }
+  80% {
+    background-color: pink;
+  }
+  90% {
+    background-color: rgb(255, 102, 102);
+  }
+  100% {
+    background-color: rgb(255, 255, 255);
+  }
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+    135deg,
+    #141e30,
+    #243b55,
+    #0f2027);
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    animation: fondo 12s ease infinite;
+
+    background-size: 400% 400%;
+}
+
+/* ANIMACION DEL FONDO */
+
+@keyframes fondo{
+
+    0%{
+        background-position: 0% 50%;
+    }
+
+    50%{
+        background-position: 100% 50%;
+    }
+
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 100%;
+
+    margin-top: 50px;
+
+    gap: 10px;
+}
+
+/* CAJAS */
+
+.caja{
+
+    width: 610px;
+    min-height: 90px;
+
+    background: linear-gradient(
+    135deg,
+    #bfe9ff,
+    #d9c2ff);
+
+    border: 2px solid rgba(255,255,255,0.7);
+
+    border-radius: 0px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+
+    color: #442266;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    box-shadow:
+    0 15px 30px rgba(120, 80, 180, 0.35);
+
+    transition: all 0.3s ease;
+
+    cursor: pointer;
+
+    margin: 8px 0;
+}
+
+/* EFECTO HOVER */
+
+.caja:hover{
+    transform: translateY(-6px);
+
+    background: linear-gradient(
+    135deg,
+    #ccefff,
+    #e2ccff);
+
+    box-shadow:
+    0 20px 40px rgba(120, 80, 180, 0.45);
+
+    border: 2px solid #b388ff;
+}
+
+/* IMAGENES */
+
+.caja img{
+
+    width: 70px;
+    height: 70px;
+    border-radius: 15px;
+    object-fit: cover;
+    transition: all 0.4s ease;
+}
+
+/* EFECTO IMAGEN */
+
+.caja:hover img{
+
+    transform: rotate(12deg) scale(1.15);
+}
+.banner{
+
+    width: 100%;
+    height: 200px;
+
+    background: linear-gradient(
+    90deg,
+    #9edfff,
+    #c7a8ff);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    box-shadow:
+    0 10px 25px rgba(120,80,180,0.3);
+}
+
+/* LOGO */
+
+.logo-cobach{
+
+    width: 225px;
+    position: absolute;
+    left: 20px;
+    top: 0px;
+    filter: drop-shadow(0 0 15px rgb(255, 0, 174));
+}
+
+/* TEXO */
+
+.texto-banner{
+
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.texto-banner h1{
+
+    font-size: 38px;
+    text-shadow: 0 0 15px rgb(243, 227, 79);
+}
+
+.texto-banner p{
+
+    font-size: 22px;
+    color: rgb(243, 227, 79);
+}
+.link-caja{
+
+    text-decoration: none;
+}
